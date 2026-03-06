@@ -1,0 +1,144 @@
+.nav-blocks-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    /* padding: 20px; */
+    /* background-color: rgba(47, 59, 76, 0.65); */
+  }
+  
+  .nav-block {
+    width: 180px;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-block:hover {
+    transform: translateY(-5px);
+  }
+  
+  .nav-image-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    /* border-radius: 8px; */
+    /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); */
+  }
+  
+  .nav-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+  }
+  
+  .nav-block:hover .nav-image {
+    transform: scale(1.05);
+  }
+  
+  .nav-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent); */
+  }
+  
+  .nav-title {
+    margin-top: 10px;
+    color: black;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+  
+  .nav-block:hover .nav-title {
+    color: #FFC400;
+  }
+
+
+  .decouvrir-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ffd966;
+    text-align: center;
+    margin: 40px 0 30px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    position: relative;
+    animation: fadeInUp 1s ease-out;
+  }
+  
+  /* Animation simple à l'apparition */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .decouvrir-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    margin: 12px auto 0;
+    background-color: #ffd966;
+    border-radius: 2px;
+    animation: expand 1s ease-out;
+  }
+  
+  @keyframes expand {
+    from {
+      width: 0;
+    }
+    to {
+      width: 80px;
+    }
+  }
+  
+  
+  @media (max-width: 768px) {
+    .nav-blocks-container {
+      justify-content: center;
+      gap: 15px;
+    }
+    
+    .nav-block {
+      width: 140px;
+    }
+    
+    .nav-image-container {
+      height: 100px;
+    }
+    
+    .nav-title {
+      font-size: 14px;
+
+    }
+      .nav-block {
+      width: 120px;
+    }
+    
+    .nav-image-container {
+      height: 80px;
+    }
+  }
+  
+ 
+
+    
+  
+
+
+
+  

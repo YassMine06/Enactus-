@@ -1,0 +1,159 @@
+.about-section {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  min-height: 100vh;
+  /* padding: 120px 20px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 20px; */
+}
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.about-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #ffd966;
+  text-align: center;
+  margin: 0px 0 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+  position: relative;
+  animation: fadeInUp 1s ease-out;
+}
+
+/* Animation simple à l'apparition */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.about-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin: 12px auto 0;
+  background-color: #ffd966;
+  border-radius: 2px;
+  animation: expand 1s ease-out;
+}
+
+@keyframes expand {
+  from {
+    width: 0;
+  }
+  to {
+    width: 80px;
+  }
+}
+
+.achievement-list {
+  position: relative;
+  width: 100vw;
+  height: 70vh;
+  overflow: hidden;
+  overflow-x: hidden;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.about-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-text h2 {
+  font-size: 30px;
+  color: #1e1e1e;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.about-text h2 span {
+  font-size: 18px;
+  color: #777;
+  font-weight: normal;
+  display: block;
+}
+
+.about-text h3 {
+  font-size: 24px;
+  color: #FBC400;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  font-size: 17px;
+  color: #444;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+@media (max-width: 700px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    background-color: transparent;
+  }
+  .about-image img {
+    width: 100%;
+    max-width: 400px;
+  }
+  .about-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-text h2 {
+  font-size: 20px;
+  display: block;
+}
+
+.about-text h2 span {
+  font-size: 10px;
+  display: block;
+}
+
+.about-text h3 {
+  font-size: 18px;
+}
+
+.about-text p {
+  font-size: 14px;
+  text-align: center;
+}
+.about-title {
+  font-size: 2.5rem;
+  margin: 0px 0 20px;}
+
+}

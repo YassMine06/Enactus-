@@ -1,0 +1,128 @@
+.footer {
+    background-color: #232C36;
+    color: #D1D5DB;
+    padding: 50px 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+  }
+  
+  .footer-section {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  .footer-logo {
+    width: 170px;
+    margin-bottom: 20px;
+  }
+  
+  .footer-contact a {
+    color: #FACC15;
+    text-decoration: none;
+  }
+  
+  .footer-contact a:hover {
+    text-decoration: underline;
+  }
+  
+  .footer-section h2 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 15px;
+    margin-top: 30px;
+  }
+  
+  .yellow {
+    color: #FACC15;
+    font-weight: bold;
+  }
+  
+  .social-icons {
+    display: flex;
+    gap: 15px;
+    /* margin-bottom: 20px; */
+  }
+  .social-icon {
+  width: 50px;
+  height: 50px;
+  /* object-fit: contain; */
+}
+
+
+  .social-icons a {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+    transition: background-color 0.3s;
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .social-icons a:hover {
+    background-color: #FACC15;
+    color: black;
+  }
+  
+  /* .subscribe-button {
+    background: none;
+    border: 1px solid #FACC15;
+    color: #FACC15;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .subscribe-button:hover {
+    background-color: #FACC15;
+    color: black;
+  } */
+  
+  .footer-bottom {
+    border-top: 1px solid #374151;
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 14px;
+  }
+  
+  .footer-bottom a {
+    color: #FACC15;
+    text-decoration: none;
+  }
+  
+  .footer-bottom a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Responsive Mobile */
+  @media screen and (max-width: 700px){
+    .footer-container {
+      flex-direction: column;
+      text-align: center;
+    }
+    .footer-logo {
+      width: 150px;
+      margin-bottom: 20px;
+    }
+    .social-icon{
+      width: 46px;
+      height: 45px;
+    }  
+    .social-icons {
+      justify-content: center;
+    }
+  }
+  

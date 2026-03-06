@@ -1,0 +1,110 @@
+
+.membres-container {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.membres-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ffd966;
+    margin: 30px 0 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    position: relative;
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.membres-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    margin: 10px auto 0;
+    background-color: #ffd966;
+    border-radius: 2px;
+    animation: expand 1s ease-out;
+}
+
+.membres-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    justify-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.membre-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 15px;
+    width: 250px;
+    min-height: 350px; /* Hauteur minimale au lieu de fixe */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+
+.membre-card:hover {
+    transform: translateY(-5px);
+}
+
+.membre-photo {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid #ffd966;
+    flex-shrink: 0; /* Empêche la photo de rétrécir */
+}
+
+.membre-nom {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.membre-role {
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #9b8646;
+    margin-bottom: 8px;
+}
+
+.membre-description {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-top: 10px;
+    flex-grow: 1; /* Prend tout l'espace disponible */
+    overflow: visible; /* Permet au texte de dépasser */
+    text-overflow: clip; /* Pas de ellipsis */
+    display: block; /* Retour à l'affichage normal */
+}
+
+@media screen and (max-width: 768px) {
+    .membres-container {
+        padding: 20px;
+    }
+
+    .membres-title {
+        font-size: 2.5rem;
+    }
+
+}

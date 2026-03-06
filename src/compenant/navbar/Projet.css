@@ -1,0 +1,122 @@
+.projets-container {
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  /* .projets-title {
+    text-align: center;
+    font-size: 3rem;
+    color: #ffc107;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    margin-bottom: 50px;
+  } */
+  
+  .projets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+  
+  .projet-card {
+    background: #fff8e1;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .projet-card:hover {
+    transform: scale(1.03);
+  }
+  
+  .projet-logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 15px;
+  }
+  
+  .projet-nom {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+  }
+  
+  .projet-description {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+
+  .projets-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #ffd966;
+    text-align: center;
+    margin: 40px 0 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+    position: relative;
+    animation: fadeInUp 1s ease-out;
+  }
+  
+  /* Animation simple à l'apparition */
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .projets-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    margin: 12px auto 0;
+    background-color: #ffd966;
+    border-radius: 2px;
+    animation: expand 1s ease-out;
+  }
+  
+  @keyframes expand {
+    from {
+      width: 0;
+    }
+    to {
+      width: 80px;
+    }
+  }
+    
+
+@media screen and (max-width: 768px) {
+    .projets-grid {
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+  
+    .projet-card {
+      padding: 15px;
+    }
+  
+    .projet-logo {
+      width: 80px;
+      height: 80px;
+    }
+  
+    .projet-nom {
+      font-size: 1rem;
+    }
+  
+    .projet-description {
+      font-size: 0.9rem;
+    }
+  
+}
